@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { homeContent } from "@/content/home";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { CapabilityRail } from "@/components/sections/CapabilityRail";
+import { ClientLogoSlider } from "@/components/sections/ClientLogoSlider";
 import { PlatformPillars } from "@/components/sections/PlatformPillars";
 import { FeatureShowcase } from "@/components/sections/FeatureShowcase";
 import { AiAssistantSection } from "@/components/sections/AiAssistantSection";
@@ -22,6 +23,7 @@ export default function HomePage() {
     <main>
       <HeroSection />
       <CapabilityRail />
+      <ClientLogoSlider />
       <FeatureShowcase />
       <PlatformPillars />
       <AiAssistantSection />
