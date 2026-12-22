@@ -106,6 +106,21 @@ export const homeContent = {
         title: "WhatsApp commerce",
         description: "Show products, take orders and collect payment in the chat.",
       },
+      {
+        id: "automation",
+        title: "Powerful automation and workflow",
+        description: "Trigger messages and actions from customer replies, webhooks and app events.",
+      },
+      {
+        id: "ctwa",
+        title: "Click-to-WhatsApp Ads",
+        description: "Capture Facebook and Instagram ad leads straight into Zbot with source tags.",
+      },
+      {
+        id: "forms",
+        title: "Native WhatsApp Form and Carousel",
+        description: "Collect structured details with native WhatsApp Flows and swipeable product carousels.",
+      },
     ],
   },
   aiAssistant: {

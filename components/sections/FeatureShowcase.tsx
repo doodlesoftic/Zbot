@@ -25,6 +25,18 @@ const screens: Record<string, { title: string; lines: string[] }> = {
     title: "WhatsApp Commerce",
     lines: ["Catalog: 24 active SKUs", "Cart: 2 items · ₹2,180", "Payment: Razorpay link sent in chat"],
   },
+  automation: {
+    title: "Automation & Workflow",
+    lines: ["Trigger: Razorpay payment.captured", "Condition: Order > ₹1,000 → Tag VIP", "Action: Send receipt + assign rep"],
+  },
+  ctwa: {
+    title: "Click-to-WhatsApp Ads",
+    lines: ["Source: Instagram Reel #14 (Coming soon)", "Instant greeting: Sent in <2s", "Auto-tag: ctwa_festive_lead"],
+  },
+  forms: {
+    title: "Native WhatsApp Form & Carousel",
+    lines: ["Form Flow: Multi-screen lead capture", "Carousel: 5 swipeable product cards", "Export: Synced to Google Sheets & CRM"],
+  },
 };
 
 export function FeatureShowcase() {
