@@ -13,9 +13,9 @@ export function HeroSection() {
   return (
     <section className="w-full bg-paper pt-8 pb-16 lg:pt-12 lg:pb-20 overflow-x-clip">
       <Container>
-        <div className="grid items-center gap-10 lg:grid-cols-[46fr_54fr] lg:gap-12">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[46fr_54fr] lg:gap-12">
           {/* Left 46% */}
-          <div>
+          <div className="min-w-0">
             {/* 1. Trust Badges */}
             <div className="flex flex-wrap items-center gap-3">
               <div className="inline-flex h-10 items-center gap-2.5 rounded-full border border-midnight/15 bg-paper pl-2.5 pr-4 text-[13px] font-medium text-midnight shadow-xs">
