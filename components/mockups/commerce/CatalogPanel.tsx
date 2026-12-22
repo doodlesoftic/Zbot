@@ -1,6 +1,14 @@
-import { Minus, MoreVertical, Plus, ShoppingBag, X } from "lucide-react";
+import Image from "next/image";
+import { Minus, MoreVertical, Plus, X } from "lucide-react";
 import { commerceSceneContent } from "@/content/commerce-scene";
 import { cn } from "@/lib/utils";
+
+const productImages = [
+  "/brand/products/tee-2.jpg",
+  "/brand/products/tee-3.jpg",
+  "/brand/products/tee-4.jpg",
+  "/brand/products/tee-5.jpg",
+];
 
 interface CatalogPanelProps {
   selectedCount: number;
@@ -32,8 +40,13 @@ export function CatalogPanel({ selectedCount, total, processing }: CatalogPanelP
             return (
               <div key={item.id} className="flex items-center justify-between py-2.5">
                 <div className="flex items-center gap-3">
-                  <span className="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-mist border border-midnight/10">
-                    <ShoppingBag className="h-5 w-5 text-forest" />
+                  <span className="relative inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-mist border border-midnight/10 overflow-hidden">
+                    <Image
+                      src={productImages[idx] || "/brand/products/tee-1.jpg"}
+                      alt={item.name}
+                      fill
+                      className="object-cover"
+                    />
                   </span>
                   <div>
                     <div className="text-[13px] font-medium text-midnight">{item.name}</div>

@@ -1,7 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowLeft, List, ShoppingBag } from "lucide-react";
+import { ArrowLeft, List } from "lucide-react";
 import { commerceSceneContent } from "@/content/commerce-scene";
 
 export function PhoneChat({ showConfirm }: { showConfirm: boolean }) {
@@ -60,8 +61,13 @@ export function PhoneChat({ showConfirm }: { showConfirm: boolean }) {
         style={{ left: 20, top: 150, width: 320 }}
         className="absolute z-20 rounded-[20px] rounded-bl-[4px] border border-midnight/10 bg-paper p-3.5 shadow-[0_20px_50px_rgba(0,31,63,0.12)] select-none"
       >
-        <div className="flex h-24 w-full items-center justify-center rounded-xl bg-mist border border-midnight/10">
-          <ShoppingBag className="h-8 w-8 text-forest" />
+        <div className="relative h-28 w-full rounded-xl bg-mist border border-midnight/10 overflow-hidden">
+          <Image
+            src="/brand/products/tee-1.jpg"
+            alt="Linen shirt"
+            fill
+            className="object-cover"
+          />
         </div>
         <div className="mt-3">
           <div className="text-[14px] font-semibold text-midnight">{phone.headline}</div>
