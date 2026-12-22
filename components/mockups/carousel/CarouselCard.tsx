@@ -1,10 +1,12 @@
-import { Check, ExternalLink, Reply, ShoppingBag } from "lucide-react";
+import Image from "next/image";
+import { Check, ExternalLink, Reply } from "lucide-react";
 import { carouselSceneContent } from "@/content/carousel-scene";
 import { cn } from "@/lib/utils";
 
 interface CarouselCardProps {
   name: string;
   detail: string;
+  image: string;
   position: "left" | "center" | "right";
   showAdded: boolean;
 }
@@ -15,7 +17,7 @@ const posStyles = {
   right: { left: 680, top: 240, scale: 1, zIndex: 20 },
 };
 
-export function CarouselCard({ name, detail, position, showAdded }: CarouselCardProps) {
+export function CarouselCard({ name, detail, image, position, showAdded }: CarouselCardProps) {
   const s = posStyles[position];
   const isCenter = position === "center";
 
@@ -38,8 +40,8 @@ export function CarouselCard({ name, detail, position, showAdded }: CarouselCard
       )}
     >
       <div>
-        <div className="relative flex h-28 w-full items-center justify-center rounded-xl bg-mist border border-midnight/10">
-          <ShoppingBag className="h-9 w-9 text-forest" />
+        <div className="relative h-28 w-full rounded-xl bg-mist border border-midnight/10 overflow-hidden">
+          <Image src={image} alt={name} fill className="object-cover" />
           {isCenter && showAdded && (
             <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded-full bg-lime px-2.5 py-0.5 text-[10px] font-semibold text-midnight shadow-xs">
               <Check className="h-3 w-3" />

@@ -75,18 +75,21 @@ export function CarouselScene() {
           <CarouselCard
             name={cards[leftIdx].name}
             detail={cards[leftIdx].detail}
+            image={cards[leftIdx].image}
             position="left"
             showAdded={false}
           />
           <CarouselCard
             name={cards[centerIndex].name}
             detail={cards[centerIndex].detail}
+            image={cards[centerIndex].image}
             position="center"
             showAdded={showAdded}
           />
           <CarouselCard
             name={cards[rightIdx].name}
             detail={cards[rightIdx].detail}
+            image={cards[rightIdx].image}
             position="right"
             showAdded={false}
           />
