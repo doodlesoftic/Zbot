@@ -81,12 +81,12 @@ export function PricingTeaser() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <div className="inline-flex items-center rounded-full border border-midnight/15 bg-paper p-1">
+            <div className="inline-flex max-w-full flex-wrap items-center justify-center rounded-full border border-midnight/15 bg-paper p-1">
               <button
                 type="button"
                 onClick={() => setBilling("monthly")}
                 className={cn(
-                  "min-h-[40px] rounded-full px-5 text-sm font-medium transition-colors cursor-pointer",
+                  "min-h-[40px] rounded-full px-4 sm:px-5 text-sm font-medium transition-colors cursor-pointer",
                   billing === "monthly" ? "bg-midnight text-white" : "text-midnight"
                 )}
               >
@@ -96,7 +96,7 @@ export function PricingTeaser() {
                 type="button"
                 onClick={() => setBilling("yearly")}
                 className={cn(
-                  "min-h-[40px] rounded-full px-5 text-sm font-medium transition-colors flex items-center gap-2 cursor-pointer",
+                  "min-h-[40px] rounded-full px-4 sm:px-5 text-sm font-medium transition-colors flex items-center gap-2 cursor-pointer",
                   billing === "yearly" ? "bg-midnight text-white" : "text-midnight"
                 )}
               >
@@ -130,7 +130,7 @@ export function PricingTeaser() {
 
         <div className="mt-12 grid gap-6 lg:grid-cols-3 items-stretch">
           {/* Growth */}
-          <div className="relative flex flex-col justify-between rounded-tail border-2 border-forest bg-paper p-6 md:p-8 shadow-[0_24px_60px_-15px_rgba(0,31,63,0.12)]">
+          <div className="relative min-w-0 flex flex-col justify-between rounded-tail border-2 border-forest bg-paper p-5 sm:p-6 md:p-8 shadow-[0_24px_60px_-15px_rgba(0,31,63,0.12)]">
             <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-forest px-4 py-1 text-[11px] font-semibold uppercase tracking-wider text-white">
               MOST POPULAR
             </div>
@@ -169,7 +169,7 @@ export function PricingTeaser() {
           </div>
 
           {/* Scale */}
-          <div className="flex flex-col justify-between rounded-tail border border-midnight/15 bg-paper p-6 md:p-8">
+          <div className="min-w-0 flex flex-col justify-between rounded-tail border border-midnight/15 bg-paper p-5 sm:p-6 md:p-8">
             <div>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2.5">
@@ -205,7 +205,7 @@ export function PricingTeaser() {
           </div>
 
           {/* Custom Plan */}
-          <div className="flex flex-col justify-between rounded-tail border border-midnight/15 bg-paper p-6 md:p-8">
+          <div className="min-w-0 flex flex-col justify-between rounded-tail border border-midnight/15 bg-paper p-5 sm:p-6 md:p-8">
             <div>
               <div className="flex items-center gap-2.5">
                 <span className="inline-flex h-9 w-9 items-center justify-center rounded-tail-sm bg-mist text-forest">

@@ -229,7 +229,7 @@ export default function PricingPage() {
         <Container>
           <div className="grid gap-6 lg:grid-cols-3 items-stretch">
             {/* Growth */}
-            <div className="relative flex flex-col justify-between rounded-tail border-2 border-forest bg-paper p-6 md:p-8 shadow-[0_24px_60px_-15px_rgba(0,31,63,0.12)]">
+            <div className="relative min-w-0 flex flex-col justify-between rounded-tail border-2 border-forest bg-paper p-5 sm:p-6 md:p-8 shadow-[0_24px_60px_-15px_rgba(0,31,63,0.12)]">
               <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-forest px-4 py-1 text-[11px] font-semibold uppercase tracking-wider text-white">
                 MOST POPULAR
               </div>
@@ -302,7 +302,7 @@ export default function PricingPage() {
             </div>
 
             {/* Scale */}
-            <div className="flex flex-col justify-between rounded-tail border border-midnight/15 bg-paper p-6 md:p-8">
+            <div className="min-w-0 flex flex-col justify-between rounded-tail border border-midnight/15 bg-paper p-5 sm:p-6 md:p-8">
               <div>
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2.5">
@@ -371,7 +371,7 @@ export default function PricingPage() {
             </div>
 
             {/* Custom Plan */}
-            <div className="flex flex-col justify-between rounded-tail border border-midnight/15 bg-paper p-6 md:p-8">
+            <div className="min-w-0 flex flex-col justify-between rounded-tail border border-midnight/15 bg-paper p-5 sm:p-6 md:p-8">
               <div>
                 <div className="flex items-center gap-2.5">
                   <span className="inline-flex h-9 w-9 items-center justify-center rounded-tail-sm bg-mist text-forest">

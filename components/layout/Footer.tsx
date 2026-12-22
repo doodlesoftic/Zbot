@@ -86,7 +86,7 @@ export function Footer() {
         {/* Giant cropped Zbot wordmark */}
         <div
           aria-hidden="true"
-          className="mt-8 select-none text-[clamp(88px,20vw,240px)] font-bold leading-[0.8] tracking-[-0.05em] text-white/10 -mb-10"
+          className="mt-8 select-none text-[clamp(64px,20vw,240px)] font-bold leading-[0.8] tracking-[-0.05em] text-white/10 -mb-6 sm:-mb-10"
         >
           Zbot
         </div>

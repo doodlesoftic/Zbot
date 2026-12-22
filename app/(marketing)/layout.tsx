@@ -8,10 +8,10 @@ export default function MarketingLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="flex min-h-dvh w-full flex-col overflow-x-clip">
       <AnnouncementBar />
       <Header />
-      <div className="flex-1">{children}</div>
+      <div className="flex-1 min-w-0">{children}</div>
       <Footer />
     </div>
   );

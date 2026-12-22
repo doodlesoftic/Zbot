@@ -17,28 +17,28 @@ export function HeroSection() {
           {/* Left 46% */}
           <div className="min-w-0">
             {/* 1. Trust Badges */}
-            <div className="flex flex-wrap items-center gap-3">
-              <div className="inline-flex h-10 items-center gap-2.5 rounded-full border border-midnight/15 bg-paper pl-2.5 pr-4 text-[13px] font-medium text-midnight shadow-xs">
+            <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
+              <div className="inline-flex min-h-10 max-w-full items-center gap-2.5 rounded-full border border-midnight/15 bg-paper pl-2.5 pr-4 py-1.5 text-[12px] sm:text-[13px] font-medium text-midnight shadow-xs">
                 <Image
                   src="/brand/whatsapp.png"
                   alt="WhatsApp"
                   width={22}
                   height={22}
-                  className="h-[22px] w-[22px] object-contain"
+                  className="h-[20px] w-[20px] sm:h-[22px] sm:w-[22px] shrink-0 object-contain"
                 />
-                <span>Powered by Official WhatsApp Business API</span>
+                <span className="leading-tight">Powered by Official WhatsApp Business API</span>
               </div>
 
               {siteConfig.isMetaBusinessPartner && (
-                <div className="inline-flex h-10 items-center gap-2.5 rounded-full border border-midnight/15 bg-paper pl-2.5 pr-4 text-[13px] font-medium text-nuit shadow-xs">
+                <div className="inline-flex min-h-10 max-w-full items-center gap-2.5 rounded-full border border-midnight/15 bg-paper pl-2.5 pr-4 py-1.5 text-[12px] sm:text-[13px] font-medium text-nuit shadow-xs">
                   <Image
                     src="/brand/meta.png"
                     alt="Meta"
                     width={22}
                     height={16}
-                    className="h-[16px] w-auto object-contain"
+                    className="h-[15px] w-auto shrink-0 object-contain"
                   />
-                  <span>Meta Business Partner</span>
+                  <span className="leading-tight">Meta Business Partner</span>
                 </div>
               )}
             </div>

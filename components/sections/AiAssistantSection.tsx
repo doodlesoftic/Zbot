@@ -2,14 +2,15 @@ import { homeContent } from "@/content/home";
 import { TitleWithMarker } from "@/components/ui/TitleWithMarker";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { Container } from "@/components/ui/Container";
 
 export function AiAssistantSection() {
   const { aiAssistant } = homeContent;
   return (
-    <section className="w-full bg-mist py-[72px] lg:py-[128px]">
-      <div className="mx-auto max-w-[1390px] px-5 md:px-8 lg:px-12">
-        <div className="grid items-center gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-6">
+    <section className="w-full bg-mist py-[56px] md:py-[88px] lg:py-[120px]">
+      <Container>
+        <div className="grid items-center gap-10 lg:gap-12 lg:grid-cols-12">
+          <div className="min-w-0 lg:col-span-6">
             <TitleWithMarker
               text={aiAssistant.headline}
               highlight={aiAssistant.highlight}
@@ -34,7 +35,7 @@ export function AiAssistantSection() {
             </div>
           </div>
 
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <Card variant="product">
               <div className="flex flex-wrap items-center gap-2 pb-4 border-b border-midnight/10">
                 {aiAssistant.sources.map((src) => (
@@ -54,7 +55,7 @@ export function AiAssistantSection() {
                 <div className="ml-auto max-w-[85%] rounded-tail-sm bg-midnight p-3 text-sm text-white">
                   Custom orders can be adjusted within 24 hours of confirmation. Want me to connect you with our team?
                 </div>
-                <div className="flex items-center justify-between rounded-tail-sm border border-forest/30 bg-forest/5 px-3 py-2 text-xs text-forest">
+                <div className="flex flex-wrap items-center justify-between gap-2 rounded-tail-sm border border-forest/30 bg-forest/5 px-3 py-2 text-xs text-forest">
                   <span>Handover rule ready: Escalate to Support</span>
                   <span>Full history attached</span>
                 </div>
@@ -62,7 +63,7 @@ export function AiAssistantSection() {
             </Card>
           </div>
         </div>
-      </div>
+      </Container>
     </section>
   );
 }

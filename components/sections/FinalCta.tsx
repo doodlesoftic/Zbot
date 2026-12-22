@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/Button";
 import { QuadrantArt } from "@/components/ui/QuadrantArt";
+import { Container } from "@/components/ui/Container";
 
 interface FinalCtaProps {
   headline: string;
@@ -18,12 +19,12 @@ export function FinalCta({
 }: FinalCtaProps) {
   return (
     <section className="w-full bg-paper py-12 lg:py-20">
-      <div className="mx-auto max-w-[1390px] px-5 md:px-8 lg:px-12">
+      <Container>
         <div
           className={
             dark
-              ? "relative overflow-hidden rounded-tail bg-midnight px-6 py-16 text-center text-white md:px-12 lg:py-24"
-              : "relative overflow-hidden rounded-tail border-2 border-lime bg-mist px-6 py-16 text-center text-midnight md:px-12 lg:py-24"
+              ? "relative overflow-hidden rounded-tail bg-midnight px-5 py-14 text-center text-white sm:px-8 md:px-12 lg:py-24"
+              : "relative overflow-hidden rounded-tail border-2 border-lime bg-mist px-5 py-14 text-center text-midnight sm:px-8 md:px-12 lg:py-24"
           }
         >
           {dark && (
@@ -65,7 +66,7 @@ export function FinalCta({
             </div>
           </div>
         </div>
-      </div>
+      </Container>
     </section>
   );
 }

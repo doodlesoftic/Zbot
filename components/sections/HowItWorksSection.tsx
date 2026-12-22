@@ -1,12 +1,13 @@
 import { homeContent } from "@/content/home";
 import { TitleWithMarker } from "@/components/ui/TitleWithMarker";
 import { Reveal } from "@/components/ui/MotionPrimitives";
+import { Container } from "@/components/ui/Container";
 
 export function HowItWorksSection() {
   const { howItWorks } = homeContent;
   return (
-    <section className="w-full bg-paper py-[72px] lg:py-[128px]">
-      <div className="mx-auto max-w-[1390px] px-5 md:px-8 lg:px-12">
+    <section className="w-full bg-paper py-[56px] md:py-[88px] lg:py-[120px]">
+      <Container>
         <TitleWithMarker
           text={howItWorks.headline}
           highlight={howItWorks.highlight}
@@ -33,7 +34,7 @@ export function HowItWorksSection() {
             </Reveal>
           ))}
         </div>
-      </div>
+      </Container>
     </section>
   );
 }

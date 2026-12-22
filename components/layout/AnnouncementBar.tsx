@@ -32,7 +32,7 @@ export function AnnouncementBar() {
   };
 
   return (
-    <div className="relative z-50 flex min-h-[40px] w-full items-center justify-center bg-midnight px-10 py-2 text-center text-[14px] text-white">
+    <div className="relative z-50 flex min-h-[40px] w-full items-center justify-center bg-midnight pl-4 pr-12 py-2 text-center text-[13px] sm:px-12 sm:text-[14px] text-white">
       <p className="leading-snug">
         {announcementBarContent.text}{" "}
         <Link

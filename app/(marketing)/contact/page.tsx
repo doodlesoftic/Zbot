@@ -90,8 +90,8 @@ function ContactFormInner() {
       {/* 1. Hero + Form */}
       <section className="w-full bg-paper pt-14 pb-16 lg:pt-24 lg:pb-24">
         <div className="mx-auto max-w-[1390px] px-5 md:px-8 lg:px-12">
-          <div className="grid gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-5">
+          <div className="grid gap-10 lg:gap-12 lg:grid-cols-12">
+            <div className="min-w-0 lg:col-span-5">
               <Eyebrow>Contact</Eyebrow>
               <TitleWithMarker
                 as="h1"
@@ -120,8 +120,8 @@ function ContactFormInner() {
               )}
             </div>
 
-            <div className="lg:col-span-7">
-              <Card variant="paper" className="p-6 md:p-8">
+            <div className="min-w-0 lg:col-span-7">
+              <Card variant="paper" className="p-5 sm:p-6 md:p-8">
                 {status === "success" ? (
                   <div className="rounded-tail-sm bg-mist p-6 text-midnight">
                     <h2 className="text-h3 text-forest">Message received</h2>

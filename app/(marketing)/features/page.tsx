@@ -81,7 +81,7 @@ export default function FeaturesOverviewPage() {
                     <Link
                       key={item.slug}
                       href={`/features/${item.slug}`}
-                      className="group flex items-center justify-between gap-4 py-5 px-4 -mx-4 rounded-tail-sm transition-colors hover:bg-paper"
+                      className="group flex items-center justify-between gap-4 py-5 px-2 sm:px-4 sm:-mx-4 rounded-tail-sm transition-colors hover:bg-paper"
                     >
                       <div>
                         <div className="flex items-center gap-2.5">

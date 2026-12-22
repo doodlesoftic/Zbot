@@ -74,11 +74,11 @@ export function HeroBoardMockup() {
   };
 
   return (
-    <div
-      onMouseMove={handleMouseMove}
-      onMouseLeave={handleMouseLeave}
-      className="relative py-4 lg:px-6"
-    >
+      <div
+        onMouseMove={handleMouseMove}
+        onMouseLeave={handleMouseLeave}
+        className="relative w-full min-w-0 py-4 lg:px-6"
+      >
       {/* Main Dashboard Frame */}
       <motion.div
         initial={shouldReduceMotion ? false : { opacity: 0, y: 18 }}
@@ -107,8 +107,8 @@ export function HeroBoardMockup() {
           {/* Workspace Content */}
           <div className="flex-1 min-w-0 p-3 space-y-3">
             {/* Top Bar */}
-            <div className="flex items-center justify-between gap-2 border-b border-midnight/10 pb-2">
-              <div className="flex items-center gap-2 rounded-lg bg-mist px-2.5 py-1 text-[11px] text-midnight/55 flex-1 max-w-[160px]">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-midnight/10 pb-2">
+              <div className="flex min-w-0 flex-1 max-w-[160px] items-center gap-2 rounded-lg bg-mist px-2.5 py-1 text-[11px] text-midnight/55">
                 <Search className="h-3 w-3 shrink-0" aria-hidden="true" />
                 <span className="truncate">Search chats...</span>
               </div>

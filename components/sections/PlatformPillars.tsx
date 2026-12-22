@@ -2,14 +2,15 @@ import { homeContent } from "@/content/home";
 import { TitleWithMarker } from "@/components/ui/TitleWithMarker";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/MotionPrimitives";
+import { Container } from "@/components/ui/Container";
 
 export function PlatformPillars() {
   const { pillars } = homeContent;
   return (
-    <section className="w-full bg-midnight text-white py-[72px] lg:py-[128px]">
-      <div className="mx-auto max-w-[1390px] px-5 md:px-8 lg:px-12">
+    <section className="w-full bg-midnight text-white py-[56px] md:py-[88px] lg:py-[120px]">
+      <Container>
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-          <div>
+          <div className="min-w-0">
             <TitleWithMarker
               text={pillars.headline}
               highlight={pillars.highlight}
@@ -47,7 +48,7 @@ export function PlatformPillars() {
             </Reveal>
           ))}
         </div>
-      </div>
+      </Container>
     </section>
   );
 }

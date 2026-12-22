@@ -56,7 +56,7 @@ export function RotatingHeroHeadline() {
       {/* Visual animated headline */}
       <div
         aria-hidden="true"
-        className="text-[clamp(30px,4.5vw,76px)] font-medium leading-[1.04] tracking-[-0.035em] text-midnight"
+        className="text-[clamp(28px,6.8vw,76px)] lg:text-[clamp(44px,4.5vw,76px)] font-medium leading-[1.06] tracking-[-0.035em] text-midnight"
       >
         {/* Line 1: static, word-by-word reveal on load */}
         <div className="flex flex-wrap gap-x-[0.24em]">

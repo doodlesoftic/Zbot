@@ -16,12 +16,12 @@ import { FormScene } from "@/components/mockups/forms/FormScene";
 
 export function FeatureTemplate({ feature }: { feature: FeaturePageData }) {
   return (
-    <main>
+    <main className="overflow-x-clip">
       {/* 1. Hero */}
-      <section className="w-full bg-paper pt-12 pb-[72px] lg:pt-20 lg:pb-[128px]">
-        <div className="mx-auto max-w-[1390px] px-5 md:px-8 lg:px-12">
-          <div className="grid items-center gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-6">
+      <section className="w-full bg-paper pt-10 pb-[56px] md:pb-[88px] lg:pt-20 lg:pb-[120px]">
+        <div className="mx-auto w-full max-w-[1390px] px-5 md:px-8 lg:px-12">
+          <div className="grid items-center gap-10 lg:gap-12 lg:grid-cols-12">
+            <div className="min-w-0 lg:col-span-6">
               <div className="flex items-center gap-3">
                 <Eyebrow>{feature.name}</Eyebrow>
                 {feature.comingSoon && <Badge variant="lime">Coming soon</Badge>}
@@ -44,7 +44,7 @@ export function FeatureTemplate({ feature }: { feature: FeaturePageData }) {
               </div>
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               {feature.slug === "chatbot-builder" ? (
                 <FlowBuilder />
               ) : feature.slug === "broadcasting" ? (
