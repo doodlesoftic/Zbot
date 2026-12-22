@@ -9,14 +9,8 @@ import { TitleWithMarker } from "@/components/ui/TitleWithMarker";
 import { Badge } from "@/components/ui/Badge";
 
 export function TestimonialsSection() {
-  const isProd = process.env.NODE_ENV === "production";
   const realItems = testimonialsContent.items.filter((i) => !i.isPlaceholder);
-
-  if (isProd && realItems.length < 3) {
-    return null;
-  }
-
-  const items = isProd ? realItems : testimonialsContent.items;
+  const items = realItems.length >= 3 ? realItems : testimonialsContent.items;
   return <TestimonialsSlider items={items} />;
 }
 
