@@ -53,7 +53,7 @@ export const solutionsList: SolutionPageData[] = [
       headline: "Campaigns your audience opens and answers",
       text: "Plan, segment, send and measure WhatsApp campaigns.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     challenges: {
       headline: "What slows marketing teams",
@@ -119,7 +119,7 @@ export const solutionsList: SolutionPageData[] = [
       headline: "Reach the lead while interest is high",
       text: "Qualify, assign and follow up every WhatsApp enquiry.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     challenges: {
       headline: "What slows sales teams",
@@ -185,7 +185,7 @@ export const solutionsList: SolutionPageData[] = [
       headline: "Faster help without losing the human touch",
       text: "Automate routine questions and give agents full context.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     challenges: {
       headline: "What slows support teams",

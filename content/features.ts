@@ -78,7 +78,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Design conversations you can see",
       text: "Build WhatsApp flows by dragging blocks on a canvas, with no code.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -139,7 +139,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Answers from your knowledge, any hour",
       text: "An AI assistant trained on your business content, with handover to people.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -200,7 +200,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "One number. Whole team. No collisions.",
       text: "A shared inbox for your WhatsApp business number.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -261,7 +261,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Send campaigns that feel personal",
       text: "Segmented template broadcasts with scheduling and delivery reporting.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -322,7 +322,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Turn a chat into a checkout",
       text: "Show a catalog, take orders and collect payments inside WhatsApp.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -383,7 +383,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Let events start the conversation",
       text: "Trigger messages and actions from what customers and your apps do.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -444,7 +444,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Your stack, connected to WhatsApp",
       text: "Link stores, payments, forms, sheets and custom systems.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -505,7 +505,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Follow up without remembering to",
       text: "Timed message sequences that nurture leads and bring buyers back.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -567,7 +567,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "From ad tap to tracked lead",
       text: "Coming soon: capture Facebook and Instagram ad leads straight into Zbot.",
       primaryCta: { label: "Join the early list", href: "/contact?topic=early-access" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -628,7 +628,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Keep your app. Add the platform.",
       text: "Use the WhatsApp Business app and Zbot on the same eligible number.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -689,7 +689,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Forms people finish inside the chat",
       text: "Collect structured details with native WhatsApp Flows.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -750,7 +750,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Fill your calendar from chat",
       text: "Let customers pick a slot, get reminders and pay inside WhatsApp.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
@@ -811,7 +811,7 @@ export const featuresList: FeaturePageData[] = [
       headline: "Your Shopify store, talking to buyers",
       text: "Order alerts, COD confirmation and cart reminders on WhatsApp.",
       primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
-      secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
+      secondaryCta: { label: "View pricing", href: "/pricing" },
     },
     howItWorks: {
       headline: "Three steps",
