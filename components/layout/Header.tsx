@@ -72,6 +72,17 @@ export function Header() {
   }, []);
 
   useEffect(() => {
+    if (mobileOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileOpen]);
+
+  useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setMegaOpen(false);
@@ -119,7 +130,7 @@ export function Header() {
             {megaOpen && (
               <div className="fixed left-0 right-0 top-[72px] z-50 pt-2">
                 <Container>
-                  <div className="rounded-tail border border-midnight/10 bg-paper p-8 shadow-2xl">
+                  <div className="max-h-[calc(100dvh-88px)] overflow-y-auto rounded-tail border border-midnight/10 bg-paper p-8 shadow-2xl">
                     <div className="grid grid-cols-4 gap-8">
                       {featureGroups.map((group) => (
                         <div key={group.group}>
