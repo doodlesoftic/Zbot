@@ -98,14 +98,7 @@ export function Header() {
         {/* Desktop Navigation */}
         <nav aria-label="Main navigation" className="hidden items-center gap-1 lg:flex">
           {/* Product Mega Menu Trigger */}
-          <div
-            className="relative"
-            onMouseEnter={() => {
-              setMegaOpen(true);
-              setSolutionsOpen(false);
-            }}
-            onMouseLeave={() => setMegaOpen(false)}
-          >
+          <div className="relative">
             <button
               type="button"
               aria-expanded={megaOpen}
@@ -186,14 +179,7 @@ export function Header() {
           </div>
 
           {/* Solutions Dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => {
-              setSolutionsOpen(true);
-              setMegaOpen(false);
-            }}
-            onMouseLeave={() => setSolutionsOpen(false)}
-          >
+          <div className="relative">
             <button
               type="button"
               aria-expanded={solutionsOpen}
