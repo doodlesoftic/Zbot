@@ -7,10 +7,8 @@ import { FeatureShowcase } from "@/components/sections/FeatureShowcase";
 import { AiAssistantSection } from "@/components/sections/AiAssistantSection";
 import { HowItWorksSection } from "@/components/sections/HowItWorksSection";
 import { IntegrationsSection } from "@/components/sections/IntegrationsSection";
-import { SolutionsSection } from "@/components/sections/SolutionsSection";
 import { PricingTeaser } from "@/components/sections/PricingTeaser";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
-import { ResponsibleMessaging } from "@/components/sections/ResponsibleMessaging";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { FinalCta } from "@/components/sections/FinalCta";
 
@@ -29,10 +27,8 @@ export default function HomePage() {
       <AiAssistantSection />
       <HowItWorksSection />
       <IntegrationsSection />
-      <SolutionsSection />
       <PricingTeaser />
       <TestimonialsSection />
-      <ResponsibleMessaging />
       <FaqSection
         headline={homeContent.faq.headline}
         highlight={homeContent.faq.highlight}
