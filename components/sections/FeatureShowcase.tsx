@@ -10,6 +10,7 @@ import { TeamInbox } from "@/components/mockups/inbox/TeamInbox";
 import { CommerceScene } from "@/components/mockups/commerce/CommerceScene";
 import { FormScene } from "@/components/mockups/forms/FormScene";
 import { BroadcastScene } from "@/components/mockups/broadcast/BroadcastScene";
+import { AutomationScene } from "@/components/mockups/automation/AutomationScene";
 import { cn } from "@/lib/utils";
 
 const screens: Record<string, { title: string; lines: string[] }> = {
@@ -100,6 +101,8 @@ export function FeatureShowcase() {
                 <TeamInbox />
               ) : activeId === "commerce" ? (
                 <CommerceScene />
+              ) : activeId === "automation" ? (
+                <AutomationScene />
               ) : activeId === "forms" ? (
                 <FormScene />
               ) : activeId === "carousel" ? (
