@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { FlowBuilder } from "@/components/mockups/flow-builder/FlowBuilder";
 import { TeamInbox } from "@/components/mockups/inbox/TeamInbox";
+import { CommerceScene } from "@/components/mockups/commerce/CommerceScene";
 import { cn } from "@/lib/utils";
 
 const screens: Record<string, { title: string; lines: string[] }> = {
@@ -89,6 +90,8 @@ export function FeatureShowcase() {
                 <FlowBuilder />
               ) : activeId === "inbox" ? (
                 <TeamInbox />
+              ) : activeId === "commerce" ? (
+                <CommerceScene />
               ) : (
                 <Card variant="product" className="min-h-[320px] flex flex-col justify-between bg-mist/40">
                   <div className="flex items-center justify-between border-b border-midnight/10 pb-4">
