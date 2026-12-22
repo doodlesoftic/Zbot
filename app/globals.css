@@ -25,6 +25,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -33,7 +34,7 @@ body {
   font-family: var(--font-sans);
   font-size: 18px;
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Signature message tail shape: 24px on three corners, 4px on bottom-left */

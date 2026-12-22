@@ -45,7 +45,7 @@ export function IntegrationsSection() {
       <Container>
         <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
           {/* Left 4 cols */}
-          <div className="lg:col-span-4">
+          <div className="min-w-0 lg:col-span-4">
             <Eyebrow dark>Zbot Integrations</Eyebrow>
             <TitleWithMarker
               text={integrations.headline}
@@ -82,7 +82,7 @@ export function IntegrationsSection() {
           </div>
 
           {/* Right 8 cols: Integration Tiles Grid */}
-          <div className="lg:col-span-8">
+          <div className="min-w-0 lg:col-span-8">
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
               {visibleTools.map(({ tool }) => (
                 <div

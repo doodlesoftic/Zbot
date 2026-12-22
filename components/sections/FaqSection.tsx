@@ -40,7 +40,7 @@ export function FaqSection({
       />
       <Container>
         <div className="grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-5">
+          <div className="min-w-0 lg:col-span-5">
             <div className="lg:sticky lg:top-28 space-y-6">
               <div>
                 <Eyebrow>{eyebrow}</Eyebrow>
@@ -70,7 +70,7 @@ export function FaqSection({
               </div>
             </div>
           </div>
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <Accordion items={items} />
           </div>
         </div>

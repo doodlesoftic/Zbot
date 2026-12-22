@@ -164,7 +164,7 @@ export function FeatureShowcase() {
 
         <div className="mt-14 grid gap-10 lg:grid-cols-12 items-start">
           {/* Left 5 cols: Scroll-triggered feature list */}
-          <div className="lg:col-span-5 space-y-3">
+          <div className="min-w-0 lg:col-span-5 space-y-3">
             {showcase.items.map((item, idx) => {
               const isActive = item.id === activeId;
               const num = String(idx + 1).padStart(2, "0");
