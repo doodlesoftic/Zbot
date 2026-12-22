@@ -6,6 +6,7 @@ import { TitleWithMarker } from "@/components/ui/TitleWithMarker";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { FlowBuilder } from "@/components/mockups/flow-builder/FlowBuilder";
+import { TeamInbox } from "@/components/mockups/inbox/TeamInbox";
 import { cn } from "@/lib/utils";
 
 const screens: Record<string, { title: string; lines: string[] }> = {
@@ -86,6 +87,8 @@ export function FeatureShowcase() {
             <div className="lg:sticky lg:top-28">
               {activeId === "chatbot" ? (
                 <FlowBuilder />
+              ) : activeId === "inbox" ? (
+                <TeamInbox />
               ) : (
                 <Card variant="product" className="min-h-[320px] flex flex-col justify-between bg-mist/40">
                   <div className="flex items-center justify-between border-b border-midnight/10 pb-4">

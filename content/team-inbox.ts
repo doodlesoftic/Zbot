@@ -1,0 +1,33 @@
+export const teamInboxContent = {
+  ariaLabel: "Sample shared inbox with assignment and notes",
+  sampleLabel: "Sample data",
+  chats: [
+    { id: "1", name: "Priya Sharma", initials: "PS", lastMsg: "Is the linen shirt available in M?", time: "2m", unread: 2, assignee: "A" },
+    { id: "2", name: "Rohan Verma", initials: "RV", lastMsg: "Order #ZB-1041 shipped?", time: "8m", unread: 0, assignee: "R" },
+    { id: "3", name: "Aisha Khan", initials: "AK", lastMsg: "Thanks, payment done!", time: "14m", unread: 0, assignee: "A" },
+    { id: "4", name: "Karan Mehta", initials: "KM", lastMsg: "Need bulk pricing for 50 units", time: "22m", unread: 1, assignee: "" },
+    { id: "5", name: "Neha Iyer", initials: "NI", lastMsg: "Can I reschedule to Friday?", time: "1h", unread: 0, assignee: "R" },
+    { id: "6", name: "Vikram Singh", initials: "VS", lastMsg: "Catalog link please", time: "2h", unread: 0, assignee: "A" },
+    { id: "7", name: "Sana Ali", initials: "SA", lastMsg: "Received, thank you!", time: "3h", unread: 0, assignee: "R" },
+  ],
+  conversation: {
+    customerName: "Priya Sharma",
+    maskedNumber: "+91 XXXXX XX210",
+    customerMsg: "Is the linen shirt available in M?",
+    botMsg: "Yes, it is. Would you like to order?",
+    productTitle: "Linen shirt (M)",
+    productPrice: "₹1,299",
+    productBtn: "View product",
+    privateNote: "Prefers evening delivery",
+    agentReply: "Hi Priya, I've kept one M aside for you.",
+    composerPlaceholder: "Type a message or / for quick replies",
+  },
+  actions: {
+    assignedAgent: "Aarav",
+    labels: ["Hot lead", "Order"],
+    sequence: "VIP Follow-up",
+    customField: "City: Delhi NCR",
+    windowStatus: "Inside 24-hour window",
+    windowLeft: "23h 42m left",
+  },
+};

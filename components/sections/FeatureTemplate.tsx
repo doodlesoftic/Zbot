@@ -8,6 +8,7 @@ import { FaqSection } from "@/components/sections/FaqSection";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { FlowBuilder } from "@/components/mockups/flow-builder/FlowBuilder";
 import { BroadcastScene } from "@/components/mockups/broadcast/BroadcastScene";
+import { TeamInbox } from "@/components/mockups/inbox/TeamInbox";
 
 export function FeatureTemplate({ feature }: { feature: FeaturePageData }) {
   return (
@@ -44,6 +45,8 @@ export function FeatureTemplate({ feature }: { feature: FeaturePageData }) {
                 <FlowBuilder />
               ) : feature.slug === "broadcasting" ? (
                 <BroadcastScene />
+              ) : feature.slug === "live-chat" ? (
+                <TeamInbox />
               ) : (
                 <Card variant="product" className="bg-mist/50">
                   <div className="flex items-center justify-between border-b border-midnight/10 pb-3">
