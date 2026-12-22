@@ -236,11 +236,6 @@ export function PricingTeaser() {
           </div>
         </div>
 
-        <div className="mt-10 flex justify-center">
-          <Button variant="secondary" href="/pricing">
-            Compare all 36 plan features
-          </Button>
-        </div>
       </Container>
     </section>
   );

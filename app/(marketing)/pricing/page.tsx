@@ -415,53 +415,6 @@ export default function PricingPage() {
             </div>
           </div>
 
-          {/* 3. Collapsible Compare All 36 Plan Features */}
-          <div className="mt-10 rounded-tail border border-midnight/15 bg-paper p-5 md:p-6">
-            <button
-              type="button"
-              onClick={() => setCompareOpen((v) => !v)}
-              aria-expanded={compareOpen}
-              className="flex w-full items-center justify-between text-left cursor-pointer"
-            >
-              <div>
-                <h2 className="text-lg font-medium text-midnight">
-                  Compare all 36 plan features
-                </h2>
-                <p className="text-sm text-midnight/65">
-                  Usage limits and the complete platform, side by side.
-                </p>
-              </div>
-              <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-mist text-midnight">
-                {compareOpen ? <Minus className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
-              </span>
-            </button>
-
-            {compareOpen && (
-              <div className="mt-6 overflow-x-auto border-t border-midnight/10 pt-6">
-                <table className="w-full border-collapse text-left text-sm">
-                  <thead>
-                    <tr className="border-b border-midnight/15">
-                      <th className="py-3 pr-4 font-medium text-midnight">Feature</th>
-                      <th className="py-3 px-4 font-medium text-midnight">Growth</th>
-                      <th className="py-3 px-4 font-medium text-midnight">Scale</th>
-                      <th className="py-3 px-4 font-medium text-midnight">Custom</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-midnight/10">
-                    {pricingContent.compare.rows.map((row) => (
-                      <tr key={row.feature}>
-                        <td className="py-3 pr-4 font-medium text-midnight">{row.feature}</td>
-                        <td className="py-3 px-4 text-midnight/80">{row.growth}</td>
-                        <td className="py-3 px-4 text-midnight/80">{row.scale}</td>
-                        <td className="py-3 px-4 text-midnight/80">{row.custom}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )}
-          </div>
-
           {/* 4. Why Businesses Choose Zbot */}
           <div className="mt-10 rounded-tail border border-midnight/15 bg-mist p-6 md:p-10">
             <div className="text-center text-xs font-semibold uppercase tracking-[0.14em] text-forest">
