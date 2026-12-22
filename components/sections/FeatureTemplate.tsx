@@ -12,6 +12,7 @@ import { TeamInbox } from "@/components/mockups/inbox/TeamInbox";
 import { CommerceScene } from "@/components/mockups/commerce/CommerceScene";
 import { AutomationScene } from "@/components/mockups/automation/AutomationScene";
 import { AdsScene } from "@/components/mockups/ctwa/AdsScene";
+import { FormScene } from "@/components/mockups/forms/FormScene";
 
 export function FeatureTemplate({ feature }: { feature: FeaturePageData }) {
   return (
@@ -56,6 +57,8 @@ export function FeatureTemplate({ feature }: { feature: FeaturePageData }) {
                 <AutomationScene />
               ) : feature.slug === "ctwa-ads" ? (
                 <AdsScene />
+              ) : feature.slug === "form-flows" ? (
+                <FormScene />
               ) : (
                 <Card variant="product" className="bg-mist/50">
                   <div className="flex items-center justify-between border-b border-midnight/10 pb-3">
