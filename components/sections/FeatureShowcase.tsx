@@ -11,6 +11,7 @@ import { CommerceScene } from "@/components/mockups/commerce/CommerceScene";
 import { FormScene } from "@/components/mockups/forms/FormScene";
 import { BroadcastScene } from "@/components/mockups/broadcast/BroadcastScene";
 import { AutomationScene } from "@/components/mockups/automation/AutomationScene";
+import { AdsScene } from "@/components/mockups/ctwa/AdsScene";
 import { cn } from "@/lib/utils";
 
 const screens: Record<string, { title: string; lines: string[] }> = {
@@ -103,6 +104,8 @@ export function FeatureShowcase() {
                 <CommerceScene />
               ) : activeId === "automation" ? (
                 <AutomationScene />
+              ) : activeId === "ctwa" ? (
+                <AdsScene />
               ) : activeId === "forms" ? (
                 <FormScene />
               ) : activeId === "carousel" ? (
