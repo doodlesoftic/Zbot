@@ -6,6 +6,7 @@ import { Card } from "@/components/ui/Card";
 import { Badge } from "@/components/ui/Badge";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { FinalCta } from "@/components/sections/FinalCta";
+import { FlowBuilder } from "@/components/mockups/flow-builder/FlowBuilder";
 
 export function FeatureTemplate({ feature }: { feature: FeaturePageData }) {
   return (
@@ -38,25 +39,29 @@ export function FeatureTemplate({ feature }: { feature: FeaturePageData }) {
             </div>
 
             <div className="lg:col-span-6">
-              <Card variant="product" className="bg-mist/50">
-                <div className="flex items-center justify-between border-b border-midnight/10 pb-3">
-                  <span className="text-sm font-medium text-midnight">
-                    {feature.mockup.title}
-                  </span>
-                  <Badge variant="lime">{feature.mockup.badge}</Badge>
-                </div>
-                <div className="mt-4 space-y-3">
-                  {feature.mockup.rows.map((row, idx) => (
-                    <div
-                      key={idx}
-                      className="rounded-tail-sm border border-midnight/10 bg-paper p-3.5 text-sm text-midnight"
-                    >
-                      {row}
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-4 text-xs text-midnight/50">Sample data</div>
-              </Card>
+              {feature.slug === "chatbot-builder" ? (
+                <FlowBuilder />
+              ) : (
+                <Card variant="product" className="bg-mist/50">
+                  <div className="flex items-center justify-between border-b border-midnight/10 pb-3">
+                    <span className="text-sm font-medium text-midnight">
+                      {feature.mockup.title}
+                    </span>
+                    <Badge variant="lime">{feature.mockup.badge}</Badge>
+                  </div>
+                  <div className="mt-4 space-y-3">
+                    {feature.mockup.rows.map((row, idx) => (
+                      <div
+                        key={idx}
+                        className="rounded-tail-sm border border-midnight/10 bg-paper p-3.5 text-sm text-midnight"
+                      >
+                        {row}
+                      </div>
+                    ))}
+                  </div>
+                  <div className="mt-4 text-xs text-midnight/50">Sample data</div>
+                </Card>
+              )}
             </div>
           </div>
         </div>

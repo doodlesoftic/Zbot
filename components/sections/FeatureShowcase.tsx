@@ -5,6 +5,7 @@ import { homeContent } from "@/content/home";
 import { TitleWithMarker } from "@/components/ui/TitleWithMarker";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { FlowBuilder } from "@/components/mockups/flow-builder/FlowBuilder";
 import { cn } from "@/lib/utils";
 
 const screens: Record<string, { title: string; lines: string[] }> = {
@@ -71,27 +72,31 @@ export function FeatureShowcase() {
 
           <div className="lg:col-span-7">
             <div className="lg:sticky lg:top-28">
-              <Card variant="product" className="min-h-[320px] flex flex-col justify-between bg-mist/40">
-                <div className="flex items-center justify-between border-b border-midnight/10 pb-4">
-                  <span className="text-sm font-medium text-midnight">{current.title}</span>
-                  <span className="rounded-full bg-paper px-2.5 py-0.5 text-xs text-midnight/60 border border-midnight/10">
-                    Sample data
-                  </span>
-                </div>
-                <div className="my-6 space-y-3">
-                  {current.lines.map((line, i) => (
-                    <div
-                      key={i}
-                      className="rounded-tail-sm bg-paper p-4 border border-midnight/10 text-sm text-midnight"
-                    >
-                      {line}
-                    </div>
-                  ))}
-                </div>
-                <div className="text-xs text-midnight/50">
-                  Interactive preview · Select a capability on the left
-                </div>
-              </Card>
+              {activeId === "chatbot" ? (
+                <FlowBuilder />
+              ) : (
+                <Card variant="product" className="min-h-[320px] flex flex-col justify-between bg-mist/40">
+                  <div className="flex items-center justify-between border-b border-midnight/10 pb-4">
+                    <span className="text-sm font-medium text-midnight">{current.title}</span>
+                    <span className="rounded-full bg-paper px-2.5 py-0.5 text-xs text-midnight/60 border border-midnight/10">
+                      Sample data
+                    </span>
+                  </div>
+                  <div className="my-6 space-y-3">
+                    {current.lines.map((line, i) => (
+                      <div
+                        key={i}
+                        className="rounded-tail-sm bg-paper p-4 border border-midnight/10 text-sm text-midnight"
+                      >
+                        {line}
+                      </div>
+                    ))}
+                  </div>
+                  <div className="text-xs text-midnight/50">
+                    Interactive preview · Select a capability on the left
+                  </div>
+                </Card>
+              )}
             </div>
           </div>
         </div>
