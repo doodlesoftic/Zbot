@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRight, Heart, MessageCircle, MoreHorizontal, Send, ShoppingBag } from "lucide-react";
+import { ArrowRight, Heart, MessageCircle, MoreHorizontal, Send } from "lucide-react";
 import { ctwaSceneContent } from "@/content/ctwa-scene";
 
 export function AdPost() {
@@ -28,8 +28,13 @@ export function AdPost() {
       </div>
 
       {/* Product Art */}
-      <div className="relative my-2.5 flex h-56 w-full items-center justify-center rounded-xl bg-mist border border-midnight/10 overflow-hidden">
-        <ShoppingBag className="h-14 w-14 text-forest" />
+      <div className="relative my-2.5 h-56 w-full rounded-xl bg-mist border border-midnight/10 overflow-hidden">
+        <Image
+          src="/brand/products/tee-1.jpg"
+          alt="Urban Loom shirt"
+          fill
+          className="object-cover"
+        />
         <span className="absolute bottom-3 left-3 rounded-full bg-lime px-3 py-1 text-[11px] font-semibold text-midnight shadow-xs">
           {ad.offerTag}
         </span>
