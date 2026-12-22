@@ -32,6 +32,7 @@ export default function HomePage() {
       <FaqSection
         headline={homeContent.faq.headline}
         highlight={homeContent.faq.highlight}
+        sub={homeContent.faq.sub}
         items={homeContent.faq.items}
       />
       <FinalCta

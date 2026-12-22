@@ -208,21 +208,59 @@ export const homeContent = {
     ],
   },
   faq: {
-    headline: "Questions buyers ask first",
-    highlight: "ask first",
+    headline: "Frequently Asked Questions",
+    highlight: "Questions",
+    sub: "Everything you need to know about Zbot and WhatsApp marketing automation.",
     items: [
-      { question: "Do I need to code?", answer: "No. Flows are built visually." },
       {
-        question: "Can I keep my number?",
-        answer: "Coexistence lets eligible numbers use the app and the platform together.",
+        question: "What is Zbot?",
+        answer:
+          "Zbot is a complete WhatsApp automation platform that helps businesses manage conversations, build chatbots, send broadcasts, and automate customer journeys using the Official WhatsApp Business API.",
       },
       {
-        question: "Do I pay Meta separately?",
-        answer: "Meta charges for messages according to its current rate card.",
+        question: "How does Zbot help my business?",
+        answer:
+          "Zbot brings campaigns, visual chatbots, a shared team inbox, and in-chat commerce into one workspace so every message has an owner and a measurable result.",
       },
       {
-        question: "Can my whole team use it?",
-        answer: "Yes, within your plan's team limit.",
+        question: "How do I set up Zbot?",
+        answer:
+          "Create your workspace, connect your number using Meta's embedded signup, import opted-in contacts via CSV or Excel, and launch your first approved template.",
+      },
+      {
+        question: "Can I use my existing WhatsApp number?",
+        answer:
+          "Yes. WhatsApp Coexistence lets eligible numbers use the WhatsApp Business app and the Zbot platform together without losing your number.",
+      },
+      {
+        question: "Can I create multiple WhatsApp chatbots at no extra cost?",
+        answer:
+          "Yes. You can build and run multiple visual chatbot flows inside your Zbot workspace with no coding required.",
+      },
+      {
+        question: "Can I create a WhatsApp AI Assistant for auto-replies?",
+        answer:
+          "Yes. Add your FAQs, product details, and policies so Zbot answers customer questions automatically and hands over to a person when needed.",
+      },
+      {
+        question: "Can I add multiple team members?",
+        answer:
+          "Yes. Every Growth, Scale, and Custom plan includes unlimited team members with role-based access in the shared inbox.",
+      },
+      {
+        question: "Do I need to pay Meta separately?",
+        answer:
+          "Yes. Meta bills conversation charges directly according to its official rate card, with 0% markup from Zbot.",
+      },
+      {
+        question: "How does Zbot's pricing work compared to Meta's charges?",
+        answer:
+          "Your Zbot plan covers unlimited platform messages, chatbots, and team members. Meta's official conversation fees are billed separately with zero markup.",
+      },
+      {
+        question: "Do I need to code to use Zbot?",
+        answer:
+          "No. Flows, broadcasts, and automations are built visually, with webhooks and a REST API available if you want to connect custom systems.",
       },
     ],
   },
