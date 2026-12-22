@@ -9,6 +9,7 @@ import { FlowBuilder } from "@/components/mockups/flow-builder/FlowBuilder";
 import { TeamInbox } from "@/components/mockups/inbox/TeamInbox";
 import { CommerceScene } from "@/components/mockups/commerce/CommerceScene";
 import { FormScene } from "@/components/mockups/forms/FormScene";
+import { BroadcastScene } from "@/components/mockups/broadcast/BroadcastScene";
 import { cn } from "@/lib/utils";
 
 const screens: Record<string, { title: string; lines: string[] }> = {
@@ -93,6 +94,8 @@ export function FeatureShowcase() {
             <div className="lg:sticky lg:top-28">
               {activeId === "chatbot" ? (
                 <FlowBuilder />
+              ) : activeId === "broadcasts" ? (
+                <BroadcastScene />
               ) : activeId === "inbox" ? (
                 <TeamInbox />
               ) : activeId === "commerce" ? (
