@@ -85,47 +85,50 @@ const customFeatures = [
   "Priority WhatsApp Support",
 ];
 
-function MetaChargesBox() {
+function MetaChargesSection() {
   return (
-    <div className="mt-8 rounded-tail-sm border border-midnight/10 bg-mist/60 p-4 text-xs">
-      <div className="flex items-center justify-between gap-2">
-        <span className="font-semibold uppercase tracking-wide text-midnight">
-          WHATSAPP API CHARGES (INDIA)
-        </span>
-        <span className="rounded-full bg-lime px-2 py-0.5 text-[10px] font-semibold text-midnight">
-          0% MARKUP
-        </span>
-      </div>
-      <p className="mt-1.5 text-midnight/70">
-        Official Meta conversation fees — billed directly by Meta with zero markup from Zbot:
-      </p>
-      <div className="mt-3 divide-y divide-midnight/10">
-        <div className="flex justify-between py-1.5">
-          <span className="text-midnight/75">Marketing</span>
-          <span className="font-medium text-midnight">₹0.8631 / msg</span>
+    <section className="w-full bg-midnight text-white py-14 lg:py-20">
+      <Container>
+        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+          <div>
+            <div className="inline-flex items-center gap-2 rounded-full bg-lime px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-midnight">
+              0% MARKUP
+            </div>
+            <h2 className="mt-4 text-h2 text-white">WHATSAPP API CHARGES (INDIA)</h2>
+            <p className="mt-3 max-w-[56ch] text-base text-white/75">
+              Official Meta conversation fees — billed directly by Meta with zero markup from Zbot.
+            </p>
+          </div>
+          <a
+            href={siteConfig.pricing.metaPricingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center text-sm font-medium text-lime hover:underline underline-offset-4"
+          >
+            See other country conversation charges →
+          </a>
         </div>
-        <div className="flex justify-between py-1.5">
-          <span className="text-midnight/75">Utility</span>
-          <span className="font-medium text-midnight">₹0.1150 / msg</span>
+
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { label: "Marketing", rate: "₹0.8631 / msg" },
+            { label: "Utility", rate: "₹0.1150 / msg" },
+            { label: "Authentication", rate: "₹0.1150 / msg" },
+            { label: "Service", rate: "1,000 free/mo, then ₹0.1150" },
+          ].map((tile) => (
+            <div
+              key={tile.label}
+              className="rounded-tail-sm border border-white/15 bg-white/5 p-5"
+            >
+              <div className="text-xs font-medium uppercase tracking-[0.14em] text-lime">
+                {tile.label}
+              </div>
+              <div className="mt-3 text-lg font-medium text-white">{tile.rate}</div>
+            </div>
+          ))}
         </div>
-        <div className="flex justify-between py-1.5">
-          <span className="text-midnight/75">Authentication</span>
-          <span className="font-medium text-midnight">₹0.1150 / msg</span>
-        </div>
-        <div className="flex justify-between py-1.5">
-          <span className="text-midnight/75">Service</span>
-          <span className="font-medium text-forest">1,000 free/mo, then ₹0.1150</span>
-        </div>
-      </div>
-      <a
-        href={siteConfig.pricing.metaPricingUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mt-3 inline-block font-medium text-forest hover:underline"
-      >
-        See other country conversation charges →
-      </a>
-    </div>
+      </Container>
+    </section>
   );
 }
 
@@ -133,6 +136,8 @@ export default function PricingPage() {
   const [billing, setBilling] = useState<Billing>("yearly");
   const [currency, setCurrency] = useState<Currency>("INR");
   const [compareOpen, setCompareOpen] = useState(false);
+  const [growthExpanded, setGrowthExpanded] = useState(false);
+  const [scaleExpanded, setScaleExpanded] = useState(false);
 
   const growthPrice =
     billing === "yearly"
@@ -265,7 +270,7 @@ export default function PricingPage() {
                     <Badge variant="mist">33 included</Badge>
                   </div>
                   <ul className="mt-4 space-y-2.5 text-sm text-midnight/85">
-                    {growthFeatures.map((feat) => (
+                    {(growthExpanded ? growthFeatures : growthFeatures.slice(0, 20)).map((feat) => (
                       <li key={feat} className="flex items-start gap-2.5">
                         <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-forest" aria-hidden="true" />
                         <span className="flex items-center gap-2 flex-wrap">
@@ -277,16 +282,23 @@ export default function PricingPage() {
                       </li>
                     ))}
                   </ul>
-                  <Link
-                    href="/contact?topic=sales"
-                    className="mt-3 inline-block text-xs font-medium text-forest hover:underline"
+                  <button
+                    type="button"
+                    onClick={() => setGrowthExpanded((v) => !v)}
+                    className="mt-3 text-xs font-semibold text-forest hover:underline cursor-pointer"
                   >
-                    Need a higher limit? Chat with our team
-                  </Link>
+                    {growthExpanded ? "Show less" : `Read more (+${growthFeatures.length - 20} more features)`}
+                  </button>
+                  <div>
+                    <Link
+                      href="/contact?topic=sales"
+                      className="mt-2 inline-block text-xs font-medium text-midnight/70 hover:text-forest hover:underline"
+                    >
+                      Need a higher limit? Chat with our team
+                    </Link>
+                  </div>
                 </div>
               </div>
-
-              <MetaChargesBox />
             </div>
 
             {/* Scale */}
@@ -327,7 +339,7 @@ export default function PricingPage() {
                     <Badge variant="mist">34 included</Badge>
                   </div>
                   <ul className="mt-4 space-y-2.5 text-sm text-midnight/85">
-                    {scaleFeatures.map((feat) => (
+                    {(scaleExpanded ? scaleFeatures : scaleFeatures.slice(0, 20)).map((feat) => (
                       <li key={feat} className="flex items-start gap-2.5">
                         <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-forest" aria-hidden="true" />
                         <span className="flex items-center gap-2 flex-wrap">
@@ -339,16 +351,23 @@ export default function PricingPage() {
                       </li>
                     ))}
                   </ul>
-                  <Link
-                    href="/contact?topic=sales"
-                    className="mt-3 inline-block text-xs font-medium text-forest hover:underline"
+                  <button
+                    type="button"
+                    onClick={() => setScaleExpanded((v) => !v)}
+                    className="mt-3 text-xs font-semibold text-forest hover:underline cursor-pointer"
                   >
-                    Need a higher limit? Chat with our team
-                  </Link>
+                    {scaleExpanded ? "Show less" : `Read more (+${scaleFeatures.length - 20} more features)`}
+                  </button>
+                  <div>
+                    <Link
+                      href="/contact?topic=sales"
+                      className="mt-2 inline-block text-xs font-medium text-midnight/70 hover:text-forest hover:underline"
+                    >
+                      Need a higher limit? Chat with our team
+                    </Link>
+                  </div>
                 </div>
               </div>
-
-              <MetaChargesBox />
             </div>
 
             {/* Custom Plan */}
@@ -393,8 +412,6 @@ export default function PricingPage() {
                   </ul>
                 </div>
               </div>
-
-              <MetaChargesBox />
             </div>
           </div>
 
@@ -446,11 +463,11 @@ export default function PricingPage() {
           </div>
 
           {/* 4. Why Businesses Choose Zbot */}
-          <div className="mt-8 rounded-tail border border-midnight/10 bg-mist/70 p-6 md:p-8">
-            <div className="text-center text-xs font-semibold uppercase tracking-[0.14em] text-midnight/55">
+          <div className="mt-10 rounded-tail border border-midnight/15 bg-mist p-6 md:p-10">
+            <div className="text-center text-xs font-semibold uppercase tracking-[0.14em] text-forest">
               WHY BUSINESSES CHOOSE ZBOT
             </div>
-            <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {[
                 { icon: ShieldCheck, text: "Official WhatsApp Business API Platform" },
                 { icon: Check, text: "Direct Meta pricing (No markup)" },
@@ -458,17 +475,23 @@ export default function PricingPage() {
                 { icon: HeartHandshake, text: "Built for marketing and customer support" },
                 { icon: ListChecks, text: "Trusted by growing businesses" },
               ].map((item) => (
-                <div key={item.text} className="flex items-center gap-3 text-sm font-medium text-midnight">
-                  <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-tail-sm bg-paper text-forest border border-midnight/10">
-                    <item.icon className="h-4 w-4" aria-hidden="true" />
+                <div
+                  key={item.text}
+                  className="flex flex-col items-start gap-3 rounded-tail-sm border border-midnight/10 bg-paper p-5 text-sm font-medium text-midnight shadow-xs"
+                >
+                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-tail-sm bg-lime text-midnight">
+                    <item.icon className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
                   </span>
-                  <span>{item.text}</span>
+                  <span className="leading-snug">{item.text}</span>
                 </div>
               ))}
             </div>
           </div>
         </Container>
       </section>
+
+      {/* 5. Separate WhatsApp API Charges (India) Section */}
+      <MetaChargesSection />
 
       {/* 5. Billing FAQ */}
       <FaqSection headline={pricingContent.faq.headline} items={pricingContent.faq.items} />
