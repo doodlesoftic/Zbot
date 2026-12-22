@@ -125,7 +125,7 @@ function TestimonialsSlider({ items }: { items: TestimonialItem[] }) {
 
         <div
           ref={trackRef}
-          className="flex gap-6 pl-5 md:pl-8"
+          className="flex gap-6 pl-5 md:pl-8 py-3"
           style={{ transform: `translateX(-${offset}px)` }}
         >
           {items.map((item) => (
