@@ -21,7 +21,7 @@ function ClientLogoMarquee({ items }: { items: ClientLogo[] }) {
   const [hovered, setHovered] = useState(false);
   const [offset, setOffset] = useState(0);
 
-  const slotStep = 180 + 56; // 180px slot + 56px gap
+  const slotStep = 140 + 24; // 140px slot + 24px gap
   const setWidth = items.length * slotStep;
   const repeatCount = Math.max(2, Math.ceil(2560 / setWidth) + 1);
 
@@ -84,14 +84,14 @@ function ClientLogoMarquee({ items }: { items: ClientLogo[] }) {
           />
 
           <div
-            className="flex items-center gap-[56px] will-change-transform"
+            className="flex items-center gap-6 will-change-transform"
             style={{ transform: `translateX(-${offset}px)` }}
           >
             {items.map((client) => (
               <LogoSlot key={client.name} client={client} />
             ))}
             {Array.from({ length: repeatCount - 1 }).map((_, repIdx) => (
-              <div key={repIdx} aria-hidden="true" className="flex items-center gap-[56px]">
+              <div key={repIdx} aria-hidden="true" className="flex items-center gap-6">
                 {items.map((client) => (
                   <LogoSlot key={`${repIdx}-${client.name}`} client={client} />
                 ))}
@@ -106,13 +106,13 @@ function ClientLogoMarquee({ items }: { items: ClientLogo[] }) {
 
 function LogoSlot({ client }: { client: ClientLogo }) {
   const img = (
-    <div className="flex h-[72px] w-[180px] shrink-0 items-center justify-center">
+    <div className="flex h-[72px] w-[140px] shrink-0 items-center justify-center">
       <Image
         src={`/brand/clients/${client.file}`}
         alt={client.name}
-        width={160}
-        height={40}
-        className="max-h-[40px] w-auto object-contain transition-all duration-250 md:grayscale md:opacity-55 hover:grayscale-0 hover:opacity-100 hover:scale-[1.06]"
+        width={132}
+        height={52}
+        className="h-[52px] w-auto max-w-[132px] object-contain transition-all duration-250 md:grayscale md:opacity-65 hover:grayscale-0 hover:opacity-100 hover:scale-[1.06]"
       />
     </div>
   );
