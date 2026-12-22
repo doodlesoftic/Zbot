@@ -6,7 +6,7 @@ import { formSceneContent } from "@/content/form-scene";
 import { InterestForm } from "./InterestForm";
 import { SignupForm } from "./SignupForm";
 import { SuccessState } from "./SuccessState";
-import { ProductCarousel } from "./ProductCarousel";
+import { CarouselScene } from "@/components/mockups/carousel/CarouselScene";
 import { useFormTimeline } from "./useFormTimeline";
 
 export function FormScene({ forceCarousel = false }: { forceCarousel?: boolean }) {
@@ -72,7 +72,7 @@ export function FormScene({ forceCarousel = false }: { forceCarousel?: boolean }
           </span>
 
           {showCarousel ? (
-            <ProductCarousel />
+            <CarouselScene />
           ) : (
             <>
               <InterestForm checkedCount={checkedCount} confirmed={confirmed} />
@@ -97,7 +97,7 @@ export function FormScene({ forceCarousel = false }: { forceCarousel?: boolean }
             {formSceneContent.sampleLabel}
           </span>
         </div>
-        <ProductCarousel />
+        <CarouselScene />
       </div>
     </div>
   );
