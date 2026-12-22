@@ -17,7 +17,7 @@ export const homeContent = {
     highlight: "real revenue.",
     sub: "Zbot brings campaigns, chatbots, team inbox and checkout into one workspace, so every message has an owner and a measurable result.",
     trustLine: "Built on the WhatsApp Business Platform. No coding needed.",
-    primaryCta: { label: "Start free trial", href: "/signup" },
+    primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
   },
   capabilityRail: {
@@ -267,7 +267,7 @@ export const homeContent = {
   finalCta: {
     headline: "Give every conversation a next step.",
     sub: "Start with one campaign and grow from there.",
-    primaryCta: { label: "Start free trial", href: "/signup" },
+    primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     secondaryCta: { label: "Talk to us", href: "/contact?topic=sales" },
   },
 };

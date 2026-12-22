@@ -85,8 +85,8 @@ export default function StyleguidePage() {
         <section className="mt-16 border-t border-midnight/10 pt-12">
           <h2 className="text-h3">Buttons</h2>
           <div className="mt-6 flex flex-wrap items-center gap-4">
-            <Button variant="primary" href="/signup">
-              Start free trial
+            <Button variant="primary" href="/contact?topic=demo">
+              Book a walkthrough
             </Button>
             <Button variant="secondary" href="/contact?topic=demo">
               Book a walkthrough
@@ -97,8 +97,8 @@ export default function StyleguidePage() {
           </div>
           <div className="mt-6 rounded-tail bg-midnight p-6 text-white">
             <div className="flex flex-wrap items-center gap-4">
-              <Button variant="dark" darkSurface href="/signup">
-                Start free trial
+              <Button variant="dark" darkSurface href="/contact?topic=demo">
+                Book a walkthrough
               </Button>
               <Button variant="secondary" darkSurface href="/contact?topic=sales">
                 Talk to us

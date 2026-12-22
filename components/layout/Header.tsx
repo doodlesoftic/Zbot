@@ -11,7 +11,6 @@ import {
   IndianRupee,
   Layers,
   LayoutGrid,
-  LogIn,
   Megaphone,
   Menu,
   MessageCircle,
@@ -29,7 +28,6 @@ import {
   Zap,
 } from "lucide-react";
 import { featureGroups, solutionsNav } from "@/content/navigation";
-import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Logo } from "@/components/ui/Logo";
 import { cn } from "@/lib/utils";
@@ -253,20 +251,6 @@ export function Header() {
           </Link>
         </nav>
 
-        {/* Desktop Right Actions */}
-        <div className="hidden items-center gap-4 lg:flex">
-          <Button
-            variant="link"
-            href="https://app.getaseed.com/auth/login"
-            iconLeft={<LogIn className="h-[18px] w-[18px]" strokeWidth={1.75} aria-hidden="true" />}
-          >
-            Log in
-          </Button>
-          <Button variant="primary" href="/signup">
-            Start free trial
-          </Button>
-        </div>
-
         {/* Mobile Menu Button */}
         <button
           type="button"
@@ -392,15 +376,6 @@ export function Header() {
               <MessageCircle className="h-[18px] w-[18px]" strokeWidth={1.75} aria-hidden="true" />
               <span>Contact</span>
             </Link>
-          </div>
-
-          <div className="border-t border-midnight/10 p-5 flex flex-col gap-3">
-            <Button variant="secondary" href="https://app.getaseed.com/auth/login" className="w-full" onClick={() => setMobileOpen(false)}>
-              Log in
-            </Button>
-            <Button variant="primary" href="/signup" className="w-full" onClick={() => setMobileOpen(false)}>
-              Start free trial
-            </Button>
           </div>
         </div>
       )}

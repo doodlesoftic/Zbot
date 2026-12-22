@@ -5,7 +5,7 @@ import { solutionsList } from "@/content/solutions";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteConfig.url;
-  const staticRoutes = ["", "/features", "/pricing", "/contact", "/login", "/signup"];
+  const staticRoutes = ["", "/features", "/pricing", "/contact"];
 
   return [
     ...staticRoutes.map((route) => ({

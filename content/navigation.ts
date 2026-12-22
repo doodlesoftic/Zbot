@@ -127,8 +127,8 @@ export const solutionsNav = [
 
 export const footerContent = {
   headline: "Conversations that move business forward.",
-  ctaLabel: "Start free trial",
-  ctaHref: "/signup",
+  ctaLabel: "Book a walkthrough",
+  ctaHref: "/contact?topic=demo",
   trademark: "WhatsApp is a trademark of its owner. (c) 2026 Zbot.",
   columns: {
     product: [

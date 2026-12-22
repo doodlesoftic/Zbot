@@ -49,7 +49,7 @@ export const featuresOverviewContent = {
   hero: {
     headline: "Every tool your WhatsApp channel needs",
     text: "Start with what hurts most. Everything shares the same contacts and inbox.",
-    cta: { label: "Start free trial", href: "/signup" },
+    cta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
   },
   index: {
     headline: "Thirteen tools, four jobs",
@@ -77,7 +77,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Design conversations you can see",
       text: "Build WhatsApp flows by dragging blocks on a canvas, with no code.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -120,7 +120,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put Chatbot Builder to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Flow Canvas",
@@ -138,7 +138,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Answers from your knowledge, any hour",
       text: "An AI assistant trained on your business content, with handover to people.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -181,7 +181,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put AI Chatbot to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "AI Assistant",
@@ -199,7 +199,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "One number. Whole team. No collisions.",
       text: "A shared inbox for your WhatsApp business number.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -242,7 +242,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put Live Chat to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Shared Inbox",
@@ -260,7 +260,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Send campaigns that feel personal",
       text: "Segmented template broadcasts with scheduling and delivery reporting.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -303,7 +303,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put Broadcasting to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Broadcast",
@@ -321,7 +321,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Turn a chat into a checkout",
       text: "Show a catalog, take orders and collect payments inside WhatsApp.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -364,7 +364,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put WhatsApp Commerce to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Commerce",
@@ -382,7 +382,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Let events start the conversation",
       text: "Trigger messages and actions from what customers and your apps do.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -425,7 +425,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put Automation to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Automation Rule",
@@ -443,7 +443,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Your stack, connected to WhatsApp",
       text: "Link stores, payments, forms, sheets and custom systems.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -486,7 +486,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put Integrations to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Connected Apps",
@@ -504,7 +504,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Follow up without remembering to",
       text: "Timed message sequences that nurture leads and bring buyers back.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -547,7 +547,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put Drip Campaigns to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Drip Sequence",
@@ -627,7 +627,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Keep your app. Add the platform.",
       text: "Use the WhatsApp Business app and Zbot on the same eligible number.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -670,7 +670,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put WhatsApp Coexistence to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Coexistence",
@@ -688,7 +688,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Forms people finish inside the chat",
       text: "Collect structured details with native WhatsApp Flows.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -731,7 +731,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put WhatsApp Form Flows to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Native Flow",
@@ -749,7 +749,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Fill your calendar from chat",
       text: "Let customers pick a slot, get reminders and pay inside WhatsApp.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -792,7 +792,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put Appointment Booking to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Booking",
@@ -810,7 +810,7 @@ export const featuresList: FeaturePageData[] = [
     hero: {
       headline: "Your Shopify store, talking to buyers",
       text: "Order alerts, COD confirmation and cart reminders on WhatsApp.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     howItWorks: {
@@ -853,7 +853,7 @@ export const featuresList: FeaturePageData[] = [
     finalCta: {
       headline: "Put Shopify Automation to work",
       text: "Set it up in your Zbot workspace.",
-      button: { label: "Start free trial", href: "/signup" },
+      button: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     mockup: {
       badge: "Shopify Sync",

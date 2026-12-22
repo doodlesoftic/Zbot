@@ -52,7 +52,7 @@ export const solutionsList: SolutionPageData[] = [
     hero: {
       headline: "Campaigns your audience opens and answers",
       text: "Plan, segment, send and measure WhatsApp campaigns.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     challenges: {
@@ -104,7 +104,7 @@ export const solutionsList: SolutionPageData[] = [
     finalCta: {
       headline: "Ready for your marketing team?",
       text: "Start small and expand.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Contact sales", href: "/contact?topic=sales" },
     },
   },
@@ -118,7 +118,7 @@ export const solutionsList: SolutionPageData[] = [
     hero: {
       headline: "Reach the lead while interest is high",
       text: "Qualify, assign and follow up every WhatsApp enquiry.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     challenges: {
@@ -170,7 +170,7 @@ export const solutionsList: SolutionPageData[] = [
     finalCta: {
       headline: "Ready for your sales team?",
       text: "Start small and expand.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Contact sales", href: "/contact?topic=sales" },
     },
   },
@@ -184,7 +184,7 @@ export const solutionsList: SolutionPageData[] = [
     hero: {
       headline: "Faster help without losing the human touch",
       text: "Automate routine questions and give agents full context.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
     },
     challenges: {
@@ -236,7 +236,7 @@ export const solutionsList: SolutionPageData[] = [
     finalCta: {
       headline: "Ready for your support team?",
       text: "Start small and expand.",
-      primaryCta: { label: "Start free trial", href: "/signup" },
+      primaryCta: { label: "Book a walkthrough", href: "/contact?topic=demo" },
       secondaryCta: { label: "Contact sales", href: "/contact?topic=sales" },
     },
   },

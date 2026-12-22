@@ -162,7 +162,7 @@ export function PricingTeaser() {
               </ul>
             </div>
             <div className="mt-8">
-              <Button variant="primary" href="/signup?plan=growth" className="w-full">
+              <Button variant="primary" href="/contact?topic=sales" className="w-full">
                 Get Growth
               </Button>
             </div>
@@ -198,7 +198,7 @@ export function PricingTeaser() {
               </ul>
             </div>
             <div className="mt-8">
-              <Button variant="dark" darkSurface={false} href="/signup?plan=scale" className="w-full bg-midnight text-white hover:bg-midnight/90">
+              <Button variant="dark" darkSurface={false} href="/contact?topic=sales" className="w-full bg-midnight text-white hover:bg-midnight/90">
                 Get Scale
               </Button>
             </div>

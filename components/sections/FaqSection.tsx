@@ -63,9 +63,6 @@ export function FaqSection({
                   <Button variant="dark" darkSurface href="/contact?topic=support">
                     Contact Support
                   </Button>
-                  <Button variant="secondary" darkSurface href="/signup">
-                    Start Free Trial
-                  </Button>
                 </div>
               </div>
             </div>
