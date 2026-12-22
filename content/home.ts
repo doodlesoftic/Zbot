@@ -118,8 +118,13 @@ export const homeContent = {
       },
       {
         id: "forms",
-        title: "Native WhatsApp Form and Carousel",
-        description: "Collect structured details with native WhatsApp Flows and swipeable product carousels.",
+        title: "Native WhatsApp Form",
+        description: "Collect structured details with native multi-screen WhatsApp Flows inside chat.",
+      },
+      {
+        id: "carousel",
+        title: "Carousel Template",
+        description: "Showcase up to 10 swipeable product or offer cards in a single WhatsApp message.",
       },
     ],
   },

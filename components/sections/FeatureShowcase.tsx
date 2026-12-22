@@ -36,8 +36,12 @@ const screens: Record<string, { title: string; lines: string[] }> = {
     lines: ["Source: Instagram Reel #14 (Coming soon)", "Instant greeting: Sent in <2s", "Auto-tag: ctwa_festive_lead"],
   },
   forms: {
-    title: "Native WhatsApp Form & Carousel",
-    lines: ["Form Flow: Multi-screen lead capture", "Carousel: 5 swipeable product cards", "Export: Synced to Google Sheets & CRM"],
+    title: "Native WhatsApp Form",
+    lines: ["Form Flow: Multi-screen lead capture", "Validation: Catch bad entries in chat", "Export: Synced to Google Sheets & CRM"],
+  },
+  carousel: {
+    title: "Carousel Template",
+    lines: ["Cards: 5 swipeable product cards", "Media: Product image + price + CTA", "Action: Direct checkout or reply"],
   },
 };
 
