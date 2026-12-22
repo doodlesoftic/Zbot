@@ -22,16 +22,8 @@ export function FinalCta({
         <div
           className={
             dark
-              ? "relative overflow-hidden rounded-tail bg-midnight/90 backdrop-blur-xl border border-white/15 px-6 py-16 text-center text-white shadow-[0_30px_80px_rgba(0,31,63,0.28)] md:px-12 lg:py-24"
+              ? "relative overflow-hidden rounded-tail bg-midnight px-6 py-16 text-center text-white md:px-12 lg:py-24"
               : "relative overflow-hidden rounded-tail border-2 border-lime bg-mist px-6 py-16 text-center text-midnight md:px-12 lg:py-24"
-          }
-          style={
-            dark
-              ? {
-                  backgroundImage:
-                    "radial-gradient(circle at 15% 20%, rgba(219, 230, 76, 0.22), transparent 50%), radial-gradient(circle at 85% 80%, rgba(116, 195, 101, 0.22), transparent 50%)",
-                }
-              : undefined
           }
         >
           {dark && (
